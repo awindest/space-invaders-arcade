@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+
+@font-face {
+	font-family: beefd;
+	font-style: normal;
+	font-weight: 500;
+	src: url('/fonts/beefd.ttf');
+}
+
+body,
+html {
+	background: black;
+	margin: 0;
+}
